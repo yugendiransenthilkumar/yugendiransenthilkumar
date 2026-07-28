@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Yugendiran Senthilkumar
+# Hi there , I'm Yugendiran Senthilkumar
 
 ### 💻 Java Full Stack Developer Trainee | IT Student | Problem Solver
 
@@ -11,16 +11,16 @@
 ### 🧑‍💻 About Me
 
 - 🎓 **B.Tech in Information Technology** at Jeppiaar Engineering College, Chennai (CGPA: 7.9)
-- 🚀 Currently training as a **Java Full Stack Developer** at QSpiders, Velachery
-- 🔭 Working on full-stack & Android projects
-- 🌱 Learning and building with **Java, Node.js, Express.js, React.js & MongoDB**
-- 🏆 Winner – Ideathon, Jeppiaar Engineering College
-- 💬 Ask me about **Java, REST APIs, OOP, or Full Stack Development**
-- ⚡ Fun fact: I love turning real-world problems into working applications
+-  Currently training as a **Java Full Stack Developer** at QSpiders, Velachery
+-  Working on full-stack & Android projects
+-  Learning and building with **Java, Node.js, Express.js, React.js & MongoDB**
+-  Winner – Ideathon, Jeppiaar Engineering College
+-  Ask me about **Java, REST APIs, OOP, or Full Stack Development**
+-  Fun fact: I love turning real-world problems into working applications
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Frontend**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -49,7 +49,7 @@
 
 ---
 
-### 🚀 Projects
+###  Projects
 
 | Project | Description | Tech Stack | Status |
 |---------|-------------|------------|--------|
@@ -59,7 +59,7 @@
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
@@ -72,14 +72,14 @@
 
 ---
 
-### 📜 Certifications & Training
+###  Certifications & Training
 
 - **Java Full Stack Development** – QSpiders, Velachery (Ongoing)
 - Web Technologies & Java – QSpiders
 
 ---
 
-### 🏆 Achievements
+###  Achievements
 
 - 🥇 **Winner** – Ideathon, Jeppiaar Engineering College (Certificate & Shield)
 - Participated in inter-college hackathons focused on problem-solving
@@ -87,7 +87,7 @@
 
 ---
 
-### 🌐 Connect with me
+###  Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yugendiransenthilkumar)
